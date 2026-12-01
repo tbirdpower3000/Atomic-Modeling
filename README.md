@@ -13,6 +13,14 @@ python3 -m http.server 8000
 # then visit http://localhost:8000
 ```
 
+## For classrooms: rebuild it with Claude
+
+Students can rebuild this app step by step with Claude, from the compass frame to orbitals, the periodic table, spectra, nuclei and particles, learning the science as they go.
+
+- **Students:** start with [`classroom/REBUILD.md`](classroom/REBUILD.md).
+- **Teachers:** see [`classroom/TEACHERS.md`](classroom/TEACHERS.md) for pacing, assessment and differentiation.
+- **Plugin:** upload [`classroom/atomic-modeling-classroom.zip`](classroom/atomic-modeling-classroom.zip) in the Claude desktop app, or add this repository as a plugin marketplace (`tbirdpower3000/Atomic-Modeling`).
+
 ## What it does
 
 - **Orbitals:** exact hydrogen-like wavefunctions as shapes, dot clouds and GPU ray-marched volumes; muons and other exotic particles via reduced mass.

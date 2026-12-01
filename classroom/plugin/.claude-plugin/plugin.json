@@ -1,0 +1,11 @@
+{
+  "name": "atomic-modeling-classroom",
+  "version": "0.1.0",
+  "description": "Rebuild the Atomic Modeling atom explorer step by step with Claude: a guided milestone course (compass frame, orbitals, periodic table, light, nuclei, transmutation, particles, solvers), a builder bot that writes tested code and explains it, a symmetry design reviewer, and an independent QC agent.",
+  "author": {
+    "name": "tbirdpower3000"
+  },
+  "homepage": "https://tbirdpower3000.github.io/Atomic-Modeling/",
+  "repository": "https://github.com/tbirdpower3000/Atomic-Modeling",
+  "keywords": ["education", "physics", "chemistry", "atoms", "orbitals", "periodic-table", "webgl", "classroom"]
+}

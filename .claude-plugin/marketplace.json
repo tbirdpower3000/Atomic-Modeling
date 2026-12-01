@@ -1,0 +1,16 @@
+{
+  "name": "atomic-modeling",
+  "owner": {
+    "name": "tbirdpower3000"
+  },
+  "metadata": {
+    "description": "Classroom kit for rebuilding the Atomic Modeling atom explorer with Claude."
+  },
+  "plugins": [
+    {
+      "name": "atomic-modeling-classroom",
+      "source": "./classroom/plugin",
+      "description": "Guided milestone course for rebuilding the Atomic Modeling atom explorer, with a builder bot, a symmetry design reviewer and a QC agent."
+    }
+  ]
+}
